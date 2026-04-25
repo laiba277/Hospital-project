@@ -1,0 +1,16 @@
+﻿@model HospitalManagement.Models.Patient
+
+<h2>Delete Patient</h2>
+
+<div class="card p-3">
+    <h4>Are you sure you want to delete?</h4>
+
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Disease:</strong> @Model.Disease</p>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <button class="btn btn-danger">Delete</button>
+        <a href="/Patient" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

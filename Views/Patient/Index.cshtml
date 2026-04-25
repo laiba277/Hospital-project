@@ -1,0 +1,46 @@
+﻿@model IEnumerable<HospitalManagement.Models.Patient>
+
+<h2 class="mb-4">Patients</h2>
+
+<form method="get" class="row mb-3">
+    <div class="col-md-4">
+        <input name="searchDoctor" class="form-control" placeholder="Search by Doctor" />
+    </div>
+    <div class="col-md-4">
+        <input name="searchDisease" class="form-control" placeholder="Search by Disease" />
+    </div>
+    <div class="col-md-4">
+        <button class="btn btn-primary w-100">Search</button>
+    </div>
+</form>
+
+<a href="/Patient/Create" class="btn btn-success mb-3">Add Patient</a>
+
+<table class="table table-bordered table-hover">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Disease</th>
+            <th>Doctor</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Age</td>
+                <td>@item.Disease</td>
+                <td>@item.Doctor</td>
+                <td>
+                    <a href="/Patient/Details/@item.Id" class="btn btn-info btn-sm">View</a>
+                    <a href="/Patient/Edit/@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                    <a href="/Patient/Delete/@item.Id" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

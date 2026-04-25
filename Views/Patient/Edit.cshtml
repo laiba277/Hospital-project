@@ -1,0 +1,32 @@
+﻿@model HospitalManagement.Models.Patient
+
+<h2>Edit Patient</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Age</label>
+        <input asp-for="Age" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Disease</label>
+        <input asp-for="Disease" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Doctor</label>
+        <input asp-for="Doctor" class="form-control" />
+    </div>
+
+    <button class="btn btn-warning">Update</button>
+    <a href="/Patient" class="btn btn-secondary">Back</a>
+
+</form>

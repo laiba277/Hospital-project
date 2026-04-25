@@ -1,0 +1,34 @@
+﻿@model HospitalManagement.Models.Patient
+
+<h2>Add Patient</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="mb-3">
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Age</label>
+        <input asp-for="Age" class="form-control" />
+        <span asp-validation-for="Age" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Disease</label>
+        <input asp-for="Disease" class="form-control" />
+        <span asp-validation-for="Disease" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Doctor</label>
+        <input asp-for="Doctor" class="form-control" />
+        <span asp-validation-for="Doctor" class="text-danger"></span>
+    </div>
+
+    <button class="btn btn-primary">Save</button>
+    <a href="/Patient" class="btn btn-secondary">Back</a>
+
+</form>
